@@ -28,3 +28,8 @@ Tongue recognition is followed by two Feature of Tongue that is-
 2.2 Tongue Texture Feature is calculate by SIFT Algorithm which is Pre-processed by Histogram Equalization.
 
 ##3. Shape feature extraction Algorithm (control Points) for Tongue Images 
+
+
+#References:
+
+http://www.emeraldinsight.com/doi/full/10.1108/02602281211197134
