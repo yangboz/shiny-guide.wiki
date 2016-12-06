@@ -14,6 +14,10 @@ system, SIFT Feature Extraction.
 
 ##1. Introduction
 
+**Purpose**
+
+– The human tongue is a unique organ that can be stuck out of the body for physical examination, and tongue diagnosis is very important in traditional Chinese medicine. Automated tongue area detection is crucial and indispensable for computer‐aided tongue diagnosis, but it is difficult to implement because of the physiological properties of the tongue. For example, as a non‐rigid organ, the tongue has a high degree of variability in size, shape, color, and texture. The purpose of this study is to address this problem.
+
 ##2. Tongue Biometric
 
 To begin with, the tongue is unique to each person in its shape (see Figure 1) and in its surface textures (see Figure 2). Second, the tongue is the only internal organ that can quite normally and easily be exposed for inspection.
